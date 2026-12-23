@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="tr"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pemosan — İç Mekân Kapıları</title>
+<link rel="stylesheet" href="style.css">
+<body>
+<svg style="display:none"><symbol id="arrow" viewBox="0 0 24 24"><path d="M2 12h19m-8-8 8 8-8 8"/></symbol></svg>
+<header><a class="brand" href="#anasayfa"><svg viewBox="0 0 42 44"><path stroke-width="3" d="M3 41V4h33v36H23V10L10 16v25M17 22v18"/></svg>PEMOSAN</a>
+<nav><a href="#anasayfa">Ana Sayfa</a><a href="#koleksiyon">Koleksiyonlar</a><a href="#tasarla">Kapını Tasarla</a><a href="#kurumsal">Kurumsal</a><a href="#iletisim">İletişim</a></nav>
+<button class="pill quote">Teklif Al <i></i></button><button id="menu" aria-label="Menü">☰</button></header>
+<main>
+<section id="anasayfa">
+<div id="back"></div>
+<div class="intro"><small>PEMOSAN KAPI SİSTEMLERİ</small>
+<h1>Mekânınıza<br><em>değer katan</em><br class="mobile"> kapılar.</h1>
+<div class="actions"><a class="pill white" href="#koleksiyon">Koleksiyonu Keşfet <i></i></a><a class="pill" href="#tasarla"><svg viewBox="0 0 24 24"><path d="M12 2 2 7v10l10 5 10-5V7L12 2v20M2 7l10 5 10-5"/></svg>Kapını Tasarla</a></div></div>
+<div class="controls"><button aria-label="Önceki" id="prev"><i></i></button><button aria-label="Sonraki" id="next"><i></i></button><b id="count"></b><span id="line"></span>04<button id="featured"></button></div>
+</section>
+<section class="pad" id="koleksiyon"><small>ÜRÜNLERİMİZ</small>
+<div class="row"><h2>Kapı Koleksiyonları</h2><button id="all">Tüm Ürünler <i></i></button></div>
+<div id="filters" hidden><input id="search" placeholder="Model ara" aria-label="Model ara"><select id="type" aria-label="Kategori"><option value="">Tüm kategoriler</option></select><select id="glass" aria-label="Cam"><option value="">Cam seçimi</option><option>Camlı</option><option>Camsız</option></select><button id="compare">Karşılaştır (0)</button></div>
+<div id="cards"></div></section>
+<section class="pad" id="tasarla"><div id="room"><div class="tools upper"><button id="time3">Akşam</button><button id="png3" title="Görsel indir">İndir ↓</button><button id="full3" aria-label="Tam ekran">⛶</button></div><div class="tools lower"><button id="swing">Kapıyı aç</button><button id="minus3" aria-label="Uzaklaştır">−</button><button id="plus3" aria-label="Yakınlaştır">+</button><button id="home3" aria-label="Açıyı sıfırla">↺</button></div><span class="status3">3D oda hazırlanıyor…</span><div id="floor"></div><div id="door"><div></div></div></div>
+<div><small>İNTERAKTİF SHOWROOM</small><h2>Kapını Tasarla</h2><label id="sceneLabel">Oda<select id="scene"><option>Salon</option><option>Yatak odası</option><option>Antre</option><option>Çalışma odası</option></select></label><label>Kapı modeli<select id="model"></select></label><div id="colors"></div><div class="actions"><button class="pill white quote">Teklif Al <i></i></button><button id="save">Tasarımı Paylaş</button></div></div></section>
+<section class="pad" id="kurumsal"><small>PEMOSAN HAKKINDA</small><h2>Detaylarda saklı uyum.</h2><p>Pemosan’da kapıyı mekânın bir parçası olarak ele alıyoruz. Ahşabın sıcaklığından lakenin sade yüzeyine uzanan koleksiyonlarımızda, kapı kanadı, kasa ve kolu birlikte tasarlıyoruz.</p><button class="pill quote">Projenizi Konuşalım <i></i></button></section>
+</main><footer id="iletisim"><strong>PEMOSAN</strong><a href="#koleksiyon">Koleksiyonlar</a><a href="#tasarla">Kapını Tasarla</a><button class="quote">İletişim <i></i></button></footer>
+<dialog><button id="close" aria-label="Kapat">×</button><div id="content"></div></dialog>
+<script src="studio.js"></script><script src="app.js"></script></body></html>
+
